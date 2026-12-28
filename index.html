@@ -1,11 +1,107 @@
 <!DOCTYPE html>
+<html lang="tr">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width">
-<title>Takkeciler</title>
-<body style="margin:0;padding:16px;background:#063;color:#fff;text-align:center;font-family:sans-serif">
-  <h1>Takkeciler</h1>
-  <p>Saç 300 TL • Sakal 150 TL</p>
-  <p>Her gün 09.00 - 21.00</p>
-  <a href="https://wa.me/905000000000" target="_blank" style="display:inline-block;background:#25D366;color:#fff;padding:14px 24px;border-radius:30px;text-decoration:none">WhatsApp’tan Randevu</a>
-  <p><a href="https://maps.google.com/?q=Kastamonu" target="_blank" style="color:#fff">📍 Konumu gör</a></p>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takkeciler Berber | Kastamonu</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--yesil:#0f3d2e;--acik:#eef1ec;--koyu:#141a17;--pirinc:#c8a24a;--kirmizi:#b8322c;--mavi:#23509a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,sans-serif;background:var(--acik);color:var(--koyu);line-height:1.6;padding-bottom:80px}
+h1,h2,.logo{font-family:Oswald,sans-serif;line-height:1.15}
+nav{position:sticky;top:0;z-index:2;background:var(--koyu);display:flex;gap:16px;padding:12px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:var(--acik);text-decoration:none}
+.logo{color:var(--pirinc);margin-right:auto}
+.direk{height:16px;background:repeating-linear-gradient(45deg,var(--kirmizi) 0 16px,#fff 16px 32px,var(--mavi) 32px 48px,#fff 48px 64px);background-size:90.5px 100%;animation:don 3s linear infinite}
+@keyframes don{to{background-position:90.5px 0}}
+@media(prefers-reduced-motion:reduce){.direk{animation:none}}
+header{background:var(--yesil);color:#fff;padding:56px 20px}
+header h1{font-size:clamp(48px,14vw,104px)}
+header p{max-width:30em;margin:12px 0 24px}
+.btn{display:inline-block;background:var(--pirinc);color:var(--koyu);border:0;border-radius:4px;padding:14px 22px;font:700 16px system-ui,sans-serif;text-decoration:none;cursor:pointer}
+section,footer{max-width:760px;margin:auto;padding:44px 20px;scroll-margin-top:50px}
+h2{font-size:34px;margin-bottom:16px}
+li{list-style:none}
+ul{padding:0}
+.fiyat li{display:flex;align-items:baseline;gap:8px;padding:10px 0;font-size:18px}
+.fiyat i{flex:1;border-bottom:2px dotted #9aa59e}
+.foto{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.foto div{aspect-ratio:3/4;background:#cfd6d0;display:grid;place-items:center;position:relative;text-align:center;font-size:13px}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+form{display:grid;gap:12px}
+label{display:flex;gap:10px;align-items:center}
+input[type=text],input[type=date],select{width:100%;padding:12px;font-size:16px;border:1px solid #8c9991;border-radius:4px;background:#fff;color:var(--koyu)}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--yesil)}
+details{border-bottom:1px solid #c5cdc7;padding:12px 0}
+summary{font-weight:700;cursor:pointer}
+footer{text-align:center}
+.sabit{position:fixed;left:16px;right:16px;bottom:14px;text-align:center;background:#25d366;box-shadow:0 4px 14px #0005;z-index:3}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#ust">Takkeciler</a><a href="#fiyat">Fiyatlar</a><a href="#galeri">Galeri</a><a href="#randevu">Randevu</a><a href="#iletisim">İletişim</a></nav>
+<div class="direk"></div>
+<header id="ust">
+  <h1>Takkeciler Berber</h1>
+  <p>Kastamonu’da saç ve sakal. Hizmetini seç, saatini yaz, WhatsApp’tan gönder.</p>
+  <a class="btn" href="#randevu">Randevu al</a>
+</header>
+<section id="fiyat">
+  <h2>Fiyatlar</h2>
+  <ul class="fiyat">
+    <li>Saç kesimi<i></i><b>300 TL</b></li>
+    <li>Sakal tıraşı<i></i><b>150 TL</b></li>
+    <li>Çocuk tıraşı<i></i><b>200 TL</b></li>
+    <li>Yıkama ve fön<i></i><b>100 TL</b></li>
+    <li>Cilt bakımı<i></i><b>250 TL</b></li>
+  </ul>
+</section>
+<section id="galeri">
+  <h2>Dükkândan kareler</h2>
+  <div class="foto">
+    <div>Fotoğraf 1<img src="1.jpg" alt="Dükkân fotoğrafı 1" onerror="this.remove()"></div>
+    <div>Fotoğraf 2<img src="2.jpg" alt="Dükkân fotoğrafı 2" onerror="this.remove()"></div>
+    <div>Fotoğraf 3<img src="3.jpg" alt="Dükkân fotoğrafı 3" onerror="this.remove()"></div>
+  </div>
+</section>
+<section id="randevu">
+  <h2>Randevu</h2>
+  <form id="form">
+    <label><input type="checkbox" value="300" data-ad="Saç kesimi" checked> Saç kesimi</label>
+    <label><input type="checkbox" value="150" data-ad="Sakal tıraşı"> Sakal tıraşı</label>
+    <label><input type="checkbox" value="200" data-ad="Çocuk tıraşı"> Çocuk tıraşı</label>
+    <label><input type="checkbox" value="100" data-ad="Yıkama ve fön"> Yıkama ve fön</label>
+    <label><input type="checkbox" value="250" data-ad="Cilt bakımı"> Cilt bakımı</label>
+    <input type="text" id="ad" placeholder="Adın" aria-label="Adın" required>
+    <input type="date" id="gun" aria-label="Gün" required>
+    <select id="saat" aria-label="Saat"></select>
+    <b id="toplam" aria-live="polite"></b>
+    <button class="btn">WhatsApp’tan gönder</button>
+  </form>
+</section>
+<section id="iletisim">
+  <h2>Sık sorulanlar</h2>
+  <details><summary>Saat kaçta açıksınız?</summary>Her gün 09.00 - 21.00 arası.</details>
+  <details><summary>Randevusuz gelebilir miyim?</summary>Evet, sıra durumuna göre bekleyebilirsin.</details>
+  <details><summary>Neredesiniz?</summary><a href="https://maps.google.com/?q=Kastamonu" target="_blank">Haritada aç</a></details>
+</section>
+<footer>Takkeciler Berber, Kastamonu</footer>
+<a class="btn sabit" href="https://wa.me/905000000000" target="_blank">WhatsApp’tan yaz</a>
+<script>
+const f=document.getElementById('form'),s=document.getElementById('saat'),g=document.getElementById('gun');
+for(let h=9;h<21;h++)for(const d of['00','30'])s.add(new Option(String(h).padStart(2,'0')+':'+d));
+const n=new Date();g.min=new Date(n-n.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const secili=()=>[...f.querySelectorAll('[type=checkbox]:checked')];
+const hesap=()=>document.getElementById('toplam').textContent='Toplam: '+secili().reduce((t,c)=>t+ +c.value,0)+' TL';
+f.addEventListener('change',hesap);hesap();
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!secili().length){document.getElementById('toplam').textContent='En az bir hizmet seç.';return}
+  const m=`Merhaba, ben ${document.getElementById('ad').value}. ${g.value} saat ${s.value} için randevu istiyorum: ${secili().map(c=>c.dataset.ad).join(', ')}`;
+  location.href='https://wa.me/905000000000?text='+encodeURIComponent(m);
+});
+</script>
 </body>
+</html>
