@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr" data-t="gece">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takkeciler Barber Studio</title>
+<meta property="og:title" content="Takkeciler Barber Studio">
+<meta property="og:image" content="https://images.unsplash.com/photo-1759134198561-e2041049419c?auto=format&fit=crop&w=1200&q=70">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;900&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#12122b;--yuz:#1d1d42;--yazi:#f4f2ff;--vurgu:#ff5c8a;--ters:#14041a}
+[data-t=zumrut]{--bg:#0b2e24;--yuz:#124335;--yazi:#f1f7ef;--vurgu:#e6b955;--ters:#1c1503}
+[data-t=gunduz]{--bg:#f4f7ff;--yuz:#fff;--yazi:#101a3a;--vurgu:#2447e8;--ters:#fff}
+[data-t=ates]{--bg:#2a0f12;--yuz:#43191d;--yazi:#fff3ea;--vurgu:#ff8a2a;--ters:#240b00}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--yazi);font:16px/1.6 Manrope,system-ui,sans-serif;padding-bottom:100px;overflow-x:hidden;transition:background .4s,color .4s}
+h1,h2,h3,.logo,.fiyat{font-family:Unbounded,system-ui,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;padding:14px 20px;background:var(--bg)}
+.logo{margin-right:auto;font-size:17px}
+.tema{display:flex;gap:8px}
+.tema button{width:28px;height:28px;border-radius:50%;border:2px solid var(--yazi);cursor:pointer}
+.tema button[aria-pressed=true]{outline:3px solid var(--vurgu);outline-offset:2px}
+.menu{width:100%;display:flex;gap:20px;font-weight:700;font-size:14px}
+.hero{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;padding:28px 20px;margin:0 10px;border-radius:28px;background:linear-gradient(#0000 25%,#000d),url('https://images.unsplash.com/photo-1759134198561-e2041049419c?auto=format&fit=crop&w=1400&q=70') center/cover;color:#fff}
+h1{font-size:clamp(38px,11vw,92px);margin:12px 0}
+#durum{align-self:flex-start;background:#0009;border-radius:30px;padding:6px 14px;font-size:14px}
+#durum::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--nokta,#fc3);margin-right:8px}
+.btn{display:inline-block;align-self:flex-start;background:var(--vurgu);color:var(--ters);border:0;border-radius:40px;font:700 16px Manrope,sans-serif;padding:15px 26px;cursor:pointer}
+.bant{overflow:hidden;background:var(--vurgu);color:var(--ters);margin:34px -10px;rotate:-2deg;padding:12px 0}
+.bant div{display:flex;width:max-content;animation:kay 30s linear infinite;font:700 18px Unbounded,sans-serif}
+.bant span{padding:0 22px}
+@keyframes kay{to{translate:-50% 0}}
+section{max-width:1000px;margin:auto;padding:40px 20px;scroll-margin-top:110px}
+h2{font-size:clamp(26px,7vw,44px);margin-bottom:22px}
+#liste{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.hizmet{display:flex;gap:14px;align-items:center;background:var(--yuz);padding:20px;border-radius:20px;border:2px solid transparent;cursor:pointer}
+.hizmet:has(input:checked){border-color:var(--vurgu)}
+.hizmet input{width:22px;height:22px;accent-color:var(--vurgu);flex:none}
+.hizmet div{flex:1}.hizmet small{display:block;opacity:.7}
+.fiyat{color:var(--vurgu);font-size:18px}
+.galeri{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:180px;grid-auto-flow:dense;gap:10px}
+figure{position:relative;border-radius:20px;overflow:hidden;background:var(--yuz)}
+figure:nth-child(1),figure:nth-child(6){grid-row:span 2}figure:nth-child(7){grid-column:span 2}
+figure img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:scale .4s}
+figure:hover img{scale:1.06}
+figcaption{position:absolute;left:10px;bottom:10px;background:#000b;color:#fff;border-radius:20px;padding:3px 12px;font-size:13px;pointer-events:none}
+@media(min-width:760px){.galeri{grid-template-columns:repeat(4,1fr);grid-auto-rows:220px}.menu{width:auto}}
+h3{font-size:16px;margin:0 0 10px}
+.sec{display:flex;gap:8px;overflow-x:auto;padding-bottom:14px;margin-bottom:12px}
+.sec button{flex:none;border:0;border-radius:30px;background:var(--yuz);color:var(--yazi);padding:11px 18px;font:700 14px Manrope,sans-serif;cursor:pointer}
+.sec button[aria-pressed=true]{background:var(--vurgu);color:var(--ters)}
+.sec button:disabled{opacity:.3}
+#ad{width:100%;padding:15px 20px;border-radius:30px;border:2px solid var(--yuz);background:var(--yuz);color:var(--yazi);font:16px Manrope,sans-serif;margin-bottom:14px}
+.harita{width:100%;height:280px;border:0;border-radius:24px}
+.alt{position:fixed;left:10px;right:10px;bottom:10px;z-index:6;display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--yuz);border-radius:40px;padding:10px 10px 10px 22px;box-shadow:0 8px 30px #0006}
+dialog{margin:auto;border:0;background:none;max-width:94vw;max-height:90vh}
+dialog img{max-width:94vw;max-height:88vh;border-radius:16px}dialog::backdrop{background:#000e}
+@media(prefers-reduced-motion:reduce){.bant div{animation:none}html{scroll-behavior:auto}}
+</style></head>
+<body>
+<nav><a class="logo" href="#">TAKKECİLER</a>
+<div class="tema" aria-label="Tema seç"></div>
+<div class="menu"><a href="#hizmetler">Hizmetler</a><a href="#kareler">Galeri</a><a href="#randevu">Randevu</a><a href="#konum">Konum</a></div></nav>
+<header class="hero"><div id="durum">Her gün 09.00 - 21.00</div><h1>Tarzın<br>burada başlar</h1><p style="margin-bottom:18px">Takkeciler Barber Studio, Kastamonu</p><a class="btn" href="#hizmetler">Randevu al</a></header>
+<div class="bant" aria-hidden="true"><div><span>Saç</span><span>Sakal</span><span>Fade</span><span>Cilt bakımı</span><span>Çocuk tıraşı</span><span>Saç</span><span>Sakal</span><span>Fade</span><span>Cilt bakımı</span><span>Çocuk tıraşı</span><span>Saç</span><span>Sakal</span><span>Fade</span><span>Cilt bakımı</span><span>Çocuk tıraşı</span><span>Saç</span><span>Sakal</span><span>Fade</span><span>Cilt bakımı</span><span>Çocuk tıraşı</span></div></div>
+<section id="hizmetler"><h2>Hizmetini seç</h2><div id="liste"></div></section>
+<section id="kareler"><h2>Salondan kareler</h2><div class="galeri"><figure><img loading="lazy" src="https://images.unsplash.com/photo-1647140655214-e4a2d914971f?auto=format&fit=crop&w=800&q=70" alt="Makas işi"><figcaption>Makas işi</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=70" alt="Ustura"><figcaption>Ustura</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=800&q=70" alt="Fön ve şekil"><figcaption>Fön ve şekil</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=70" alt="Takımlar"><figcaption>Takımlar</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=800&q=70" alt="Koltuk keyfi"><figcaption>Koltuk keyfi</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1657105052497-f996284ffff8?auto=format&fit=crop&w=800&q=70" alt="İnce ayar"><figcaption>İnce ayar</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?auto=format&fit=crop&w=800&q=70" alt="Salon"><figcaption>Salon</figcaption></figure><figure><img loading="lazy" src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=70" alt="Klasik koltuk"><figcaption>Klasik koltuk</figcaption></figure></div></section>
+<section id="randevu"><h2>Randevunu kur</h2><h3>Gün</h3><div class="sec" id="gunler"></div><h3>Saat</h3><div class="sec" id="saatler"></div><input id="ad" placeholder="Adın" aria-label="Adın"><p id="ozet" aria-live="polite"></p></section>
+<section id="konum"><h2>Bizi bul</h2><iframe class="harita" title="Harita" loading="lazy" src="https://maps.google.com/maps?q=Kastamonu&z=13&output=embed"></iframe></section>
+<div class="alt"><div><small id="adet"></small><div class="fiyat" id="toplam"></div></div><button class="btn" id="gonder" style="align-self:center">WhatsApp</button></div>
+<dialog id="buyuk" aria-label="Büyük fotoğraf"><img alt=""></dialog>
+<script>
+const NUMARA='905000000000';
+const $=id=>document.getElementById(id);
+[['Saç kesimi','Makas ve makine, yıkama dahil',300],['Sakal tıraşı','Sıcak havlu ve ustura',150],['Saç + sakal','İkisi bir arada, daha uygun',400],['Çocuk tıraşı','12 yaş altı',200],['Cilt bakımı','Buhar ve maske',250]].forEach(([ad,not,f])=>
+ $('liste').insertAdjacentHTML('beforeend',`<label class="hizmet"><input type="checkbox" data-ad="${ad}" value="${f}"><div><b>${ad}</b><small>${not}</small></div><span class="fiyat">${f} TL</span></label>`));
+let gun,saat;
+const secili=()=>[...document.querySelectorAll('.hizmet input:checked')];
+function guncelle(){
+  const s=secili();
+  $('adet').textContent=s.length?s.length+' hizmet seçildi':'Hizmet seç';
+  $('toplam').textContent=s.reduce((t,c)=>t+ +c.value,0)+' TL';
+  $('ozet').textContent=[s.map(c=>c.dataset.ad).join(', '),gun&&gun.yazi,saat].filter(Boolean).join(' • ');
+}
+function dugme(kutu,yazi,sec){
+  const b=document.createElement('button');b.type='button';b.textContent=yazi;b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{[...kutu.children].forEach(x=>x.setAttribute('aria-pressed',x===b));sec();guncelle()};
+  kutu.append(b);return b;
+}
+function saatler(){
+  $('saatler').innerHTML='';saat=null;
+  for(let h=9;h<21;h++){
+    const y=String(h).padStart(2,'0')+':00';
+    const b=dugme($('saatler'),y,()=>saat=y);
+    b.disabled=gun.tarih.toDateString()===new Date().toDateString()&&h<=new Date().getHours();
+  }
+}
+for(let i=0;i<7;i++){
+  const t=new Date();t.setDate(t.getDate()+i);
+  const yazi=i==0?'Bugün':i==1?'Yarın':t.toLocaleDateString('tr-TR',{weekday:'short',day:'numeric',month:'short'});
+  const b=dugme($('gunler'),yazi,()=>{gun={yazi:t.toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'}),tarih:t};saatler()});
+  if(i==1)b.click();
+}
+const h=+new Date().toLocaleString('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:'Europe/Istanbul'});
+$('durum').textContent=h>=9&&h<21?'Şu an açığız, 21.00’e kadar':'Şu an kapalıyız, 09.00’da açılıyoruz';
+$('durum').style.setProperty('--nokta',h>=9&&h<21?'#3ddc84':'#ff5a4f');
+const d=$('buyuk');document.querySelectorAll('.galeri img').forEach(i=>i.onclick=()=>{d.firstElementChild.src=i.src;d.showModal()});d.onclick=()=>d.close();
+$('liste').onchange=guncelle;
+$('gonder').onclick=()=>{
+  const s=secili(),ad=$('ad').value.trim();
+  const eksik=!s.length?'hizmetler':!saat||!ad?'randevu':null;
+  if(eksik){$(eksik).scrollIntoView();$('adet').textContent=!s.length?'Önce hizmet seç':!saat?'Saat seç':'Adını yaz';return}
+  location.href=`https://wa.me/${NUMARA}?text=`+encodeURIComponent(`Merhaba, ben ${ad}. ${gun.yazi} saat ${saat} için randevu istiyorum: ${s.map(c=>c.dataset.ad).join(', ')} (${$('toplam').textContent})`);
+};
+guncelle();
+
+const T={gece:'#ff5c8a',zumrut:'#e6b955',gunduz:'#2447e8',ates:'#ff8a2a'},kutu=document.querySelector('.tema');
+function tema(a){document.documentElement.dataset.t=a;[...kutu.children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.a===a));try{localStorage.setItem('tema',a)}catch(e){}}
+for(const a in T){const b=document.createElement('button');b.type='button';b.dataset.a=a;b.style.background=T[a];b.setAttribute('aria-label',a+' teması');b.onclick=()=>tema(a);kutu.append(b)}
+let k='gece';try{k=localStorage.getItem('tema')||k}catch(e){}tema(T[k]?k:'gece');
+</script>
+</body></html>
