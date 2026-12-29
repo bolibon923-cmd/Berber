@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Takkeciler Berber | Kastamonu</title>
+<meta name="description" content="Kastamonu Takkeciler Berber Salonu. Saç, sakal ve cilt bakımı için online randevu.">
+<meta property="og:title" content="Takkeciler Berber Salonu">
+<meta property="og:description" content="Saatini seç, WhatsApp’tan randevunu gönder.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1200&h=630&q=70">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💈</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--petrol:#0d2b36;--koyu:#081c24;--krem:#f2ead8;--kirmizi:#c8372d;--pirinc:#d9a84e;--mavi:#2b5c9e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--petrol);color:var(--krem);font:17px/1.6 Karla,system-ui,sans-serif;padding-bottom:96px}
+h1,h2,.logo,.fiyat{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+nav{position:sticky;top:0;z-index:5;background:var(--koyu);display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+nav a{text-decoration:none}
+.logo{color:var(--pirinc);font-size:22px}
+main,footer{max-width:980px;margin:auto;padding:0 20px}
+section{padding:56px 0;scroll-margin-top:50px}
+h2{font-size:36px;margin-bottom:20px}
+.hero{display:grid;gap:40px;align-items:center}
+h1{font-size:clamp(46px,12vw,84px)}
+h1 span{color:var(--pirinc);display:block}
+#durum{display:inline-block;border:1px solid;border-radius:30px;padding:4px 14px;margin-bottom:18px;font-size:15px}
+.hero p{margin:18px 0 26px;max-width:28em}
+.btn{display:inline-block;border:0;border-radius:6px;background:var(--kirmizi);color:#fff;font:700 17px Karla,sans-serif;padding:15px 26px;text-decoration:none;cursor:pointer}
+.ayna{position:relative;width:min(300px,85%);aspect-ratio:3/4;margin:auto;border:10px solid var(--pirinc);border-radius:200px 200px 12px 12px;overflow:hidden;background:repeating-conic-gradient(#e8dfca 0 25%,#1d4352 0 50%) 0 0/56px 56px;box-shadow:0 24px 50px #0007}
+.ayna img,.galeri img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.direk{position:absolute;left:50%;top:18%;width:64px;height:64%;transform:translateX(-50%);border-radius:32px;border-block:18px solid var(--pirinc);background:repeating-linear-gradient(45deg,var(--kirmizi) 0 18px,#fff 18px 36px,var(--mavi) 36px 54px,#fff 54px 72px) 0 0/100% 101.8px;box-shadow:inset 12px 0 16px #0005,inset -12px 0 16px #0005,0 10px 24px #0006;animation:don 3s linear infinite}
+@keyframes don{to{background-position:0 101.8px}}
+.kart{background:var(--krem);color:var(--koyu);border-radius:16px;padding:24px}
+.hizmet{display:flex;gap:14px;align-items:center;padding:16px 4px;border-bottom:2px dotted #0d2b3655;cursor:pointer}
+.hizmet input{width:22px;height:22px;accent-color:var(--kirmizi);flex:none}
+.hizmet div{flex:1}
+.hizmet small{display:block;opacity:.75}
+.fiyat{font-size:21px;color:var(--kirmizi)}
+.sec{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 22px}
+.sec button{border:2px solid var(--krem);background:none;color:var(--krem);border-radius:8px;padding:10px 14px;font:700 15px Karla,sans-serif;cursor:pointer}
+.sec button[aria-pressed=true]{background:var(--pirinc);border-color:var(--pirinc);color:var(--koyu)}
+.sec button:disabled{opacity:.3;text-decoration:line-through}
+#ad{width:100%;padding:14px;border:0;border-radius:8px;font:17px Karla,sans-serif;margin-bottom:16px}
+.galeri{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.galeri div{position:relative;aspect-ratio:3/4;border-radius:100px 100px 8px 8px;overflow:hidden;background:#1d4352;display:grid;place-items:center;font-size:14px}
+.bilgi{display:grid;gap:16px}
+footer{text-align:center;padding-block:30px;opacity:.8}
+.alt{position:fixed;inset:auto 0 0;z-index:6;background:var(--koyu);border-top:3px solid var(--pirinc);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px}
+.alt .btn{background:#178a45}
+@media(min-width:760px){.hero{grid-template-columns:1.3fr 1fr}.bilgi{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.direk{animation:none}html{scroll-behavior:auto}}
+.hero{position:relative;isolation:isolate}
+.fon{position:absolute;z-index:-1;inset:0 calc(50% - 50vw);background:linear-gradient(#081c24cc,#0d2b36),url('https://images.unsplash.com/photo-1781455793310-8427c96454c7?auto=format&fit=crop&w=1400&q=70') center/cover}
+.cerceve{position:relative;width:min(320px,90%);margin:auto}
+.cerceve .ayna{width:100%}
+.cerceve .direk{left:-6px;top:auto;bottom:-16px;width:44px;height:170px;transform:none}
+.galeri{grid-template-columns:1fr 1fr}
+@media(min-width:760px){.galeri{grid-template-columns:repeat(4,1fr)}}
+.cizgi{background:none;border:2px solid var(--krem);padding:13px 22px;margin-top:8px}
+.uclu{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.uclu div{border-top:3px solid var(--pirinc);padding-top:14px}
+h3{font:400 21px 'Alfa Slab One',serif;margin-bottom:6px}
+details{border-bottom:1px solid #f2ead844;padding:16px 0}
+summary{cursor:pointer;font-weight:700}
+details p{margin-top:8px}
+.harita{width:100%;height:280px;border:0;border-radius:16px;margin-bottom:30px}
+.galeri img{cursor:zoom-in}
+dialog{margin:auto;border:0;background:none;max-width:94vw;max-height:90vh;cursor:zoom-out}
+dialog img{display:block;max-width:94vw;max-height:88vh;border-radius:10px}
+dialog::backdrop{background:#000d}
+#durum::before{content:'';display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--nokta,#d9a84e);margin-right:8px}
+</style>
+</head>
+<body>
+<nav><a class="logo" href="#">Takkeciler</a><a href="#hizmetler">Hizmetler</a><a href="#randevu">Randevu</a><a href="#iletisim">İletişim</a></nav>
+<main>
+<section class="hero">
+  <div class="fon"></div>
+  <div>
+    <div id="durum">Her gün 09.00 - 21.00</div>
+    <h1>Takkeciler <span>Berber Salonu</span></h1>
+    <p>Kastamonu’da temiz kesim, keskin sakal, koyu muhabbet. Sıra beklemeden saatini seç.</p>
+    <a class="btn" href="#hizmetler">Randevunu oluştur</a> <a class="btn cizgi" href="tel:+905000000000">Hemen ara</a>
+  </div>
+  <div class="cerceve"><div class="ayna"><img src="ana.jpg" alt="Deri berber koltuğu" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=70'"></div><div class="direk"></div></div>
+</section>
+<section class="uclu">
+  <div><h3>Sıra bekleme</h3><p>Günü ve saati önceden seç, vaktin sana kalsın.</p></div>
+  <div><h3>Temiz takım</h3><p>Her müşteriye temiz havlu ve yeni jilet.</p></div>
+  <div><h3>Net fiyat</h3><p>Ne ödeyeceğini gelmeden gör.</p></div>
+</section>
+<section id="hizmetler">
+  <h2>Ne yapıyoruz?</h2>
+  <div class="kart" id="liste"></div>
+</section>
+<section id="randevu">
+  <h2>Gününü seç</h2>
+  <div class="sec" id="gunler"></div>
+  <h2>Saatini seç</h2>
+  <div class="sec" id="saatler"></div>
+  <input id="ad" placeholder="Adın" aria-label="Adın">
+  <p id="ozet" aria-live="polite"></p>
+</section>
+<section>
+  <h2>Dükkândan</h2>
+  <div class="galeri">
+<div><img src="1.jpg" alt="Makasla saç kesimi" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1657105052497-f996284ffff8?auto=format&fit=crop&w=700&q=70'"></div>
+<div><img src="2.jpg" alt="Usturayla tıraş" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70'"></div>
+<div><img src="3.jpg" alt="Berber aletleri" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=70'"></div>
+<div><img src="4.jpg" alt="Koltukta müşteri" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=70'"></div>
+  </div>
+</section>
+<section>
+  <h2>Merak edilenler</h2>
+  <details><summary>Randevusuz gelebilir miyim?</summary><p>Evet, sıra durumuna göre alıyoruz. Randevuyla beklemezsin.</p></details>
+  <details><summary>Randevum ne zaman kesinleşir?</summary><p>WhatsApp’tan onay mesajı aldığında.</p></details>
+  <details><summary>Gelemezsem ne yapmalıyım?</summary><p>Mümkünse bir saat önceden haber ver.</p></details>
+</section>
+<section id="iletisim" class="bilgi">
+  <div class="kart"><h2>Saatler</h2><p>Her gün<br><b>09.00 - 21.00</b></p></div>
+  <div class="kart"><h2>Adres</h2><p>Kastamonu</p><a href="https://maps.google.com/?q=Kastamonu" target="_blank"><b>Yol tarifi al</b></a></div>
+</section>
+<iframe class="harita" title="Harita" loading="lazy" src="https://maps.google.com/maps?q=Kastamonu&z=13&output=embed"></iframe>
+</main>
+<dialog id="buyuk" aria-label="Büyük fotoğraf"><img alt=""></dialog>
+<footer>© Takkeciler Berber Salonu</footer>
+<div class="alt"><div><small id="adet"></small><div class="fiyat" id="toplam"></div></div><button class="btn" id="gonder">WhatsApp’tan gönder</button></div>
+<script>
+const NUMARA='905000000000';
+const $=id=>document.getElementById(id);
+[['Saç kesimi','Makas ve makine, yıkama dahil',300],['Sakal tıraşı','Sıcak havlu ve ustura',150],['Saç + sakal','İkisi bir arada, daha uygun',400],['Çocuk tıraşı','12 yaş altı',200],['Cilt bakımı','Buhar ve maske',250]].forEach(([ad,not,f])=>
+ $('liste').insertAdjacentHTML('beforeend',`<label class="hizmet"><input type="checkbox" data-ad="${ad}" value="${f}"><div><b>${ad}</b><small>${not}</small></div><span class="fiyat">${f} TL</span></label>`));
+let gun,saat;
+const secili=()=>[...document.querySelectorAll('.hizmet input:checked')];
+function guncelle(){
+  const s=secili();
+  $('adet').textContent=s.length?s.length+' hizmet seçildi':'Hizmet seç';
+  $('toplam').textContent=s.reduce((t,c)=>t+ +c.value,0)+' TL';
+  $('ozet').textContent=[s.map(c=>c.dataset.ad).join(', '),gun&&gun.yazi,saat].filter(Boolean).join(' • ');
+}
+function dugme(kutu,yazi,sec){
+  const b=document.createElement('button');b.type='button';b.textContent=yazi;b.setAttribute('aria-pressed','false');
+  b.onclick=()=>{[...kutu.children].forEach(x=>x.setAttribute('aria-pressed',x===b));sec();guncelle()};
+  kutu.append(b);return b;
+}
+function saatler(){
+  $('saatler').innerHTML='';saat=null;
+  for(let h=9;h<21;h++){
+    const y=String(h).padStart(2,'0')+':00';
+    const b=dugme($('saatler'),y,()=>saat=y);
+    b.disabled=gun.tarih.toDateString()===new Date().toDateString()&&h<=new Date().getHours();
+  }
+}
+for(let i=0;i<7;i++){
+  const t=new Date();t.setDate(t.getDate()+i);
+  const yazi=i==0?'Bugün':i==1?'Yarın':t.toLocaleDateString('tr-TR',{weekday:'short',day:'numeric',month:'short'});
+  const b=dugme($('gunler'),yazi,()=>{gun={yazi:t.toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'}),tarih:t};saatler()});
+  if(i==1)b.click();
+}
+const h=+new Date().toLocaleString('en-GB',{hour:'2-digit',hourCycle:'h23',timeZone:'Europe/Istanbul'});
+$('durum').textContent=h>=9&&h<21?'Şu an açığız, 21.00’e kadar':'Şu an kapalıyız, 09.00’da açılıyoruz';
+$('durum').style.setProperty('--nokta',h>=9&&h<21?'#3ddc84':'#ff5a4f');
+const d=$('buyuk');document.querySelectorAll('.galeri img').forEach(i=>i.onclick=()=>{d.firstElementChild.src=i.src;d.showModal()});d.onclick=()=>d.close();
+$('liste').onchange=guncelle;
+$('gonder').onclick=()=>{
+  const s=secili(),ad=$('ad').value.trim();
+  const eksik=!s.length?'hizmetler':!saat||!ad?'randevu':null;
+  if(eksik){$(eksik).scrollIntoView();$('adet').textContent=!s.length?'Önce hizmet seç':!saat?'Saat seç':'Adını yaz';return}
+  location.href=`https://wa.me/${NUMARA}?text=`+encodeURIComponent(`Merhaba, ben ${ad}. ${gun.yazi} saat ${saat} için randevu istiyorum: ${s.map(c=>c.dataset.ad).join(', ')} (${$('toplam').textContent})`);
+};
+guncelle();
+</script>
+</body>
+</html>
